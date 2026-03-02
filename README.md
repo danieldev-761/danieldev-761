@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hey there!  
+
+- My name is Daniel Echeverría. I'm a systems engineering student and mainly a backend developer specialized in Python as a main programming language. I have experience in building or designing databases, APIs and websites.
+- I'm also interested in Data Analysis, Cibersecurity and QA.
+- In my free time, I usually like to code and learn on my own, sometimes doing some projects. I enjoy learning something new. It's always good!
+- My hobbies? Listen to varied music, mostly in English; play soccer on weekends and I love watching movies, series or anime.
+- I'm very curious. I have several online tech courses and I'm currently learning how to be a successful coder in Riwi.
 
 <!--
 **danieldev-761/danieldev-761** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
